@@ -1,0 +1,14 @@
+.vscode/**
+.vscode-test/**
+tests/**
+.gitignore
+.tmp-*
+*.vsix
+.mcp-optimized/**
+node_modules/.package-lock.json
+node_modules/**/.bin/**
+node_modules/**/README*
+node_modules/**/CHANGELOG*
+node_modules/**/LICENSE*
+node_modules/**/*.md
+node_modules/**/dist/*.mjs

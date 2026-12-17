@@ -1,0 +1,76 @@
+{
+  "name": "openapi-mcp-minifier-ide",
+  "displayName": "OpenAPI to MCP & Prompt Cache Linter (Offline Ed25519)",
+  "description": "Real-time IDE token meter & Prompt Cache prefix linter for OpenAPI specs and system prompts; Pro dereferences $ref OpenAPI YAML/JSON and exports minified mcp.json & 4-layer cache templates.",
+  "version": "1.0.0",
+  "publisher": "flyinghippo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/openapi-mcp-minifier-ide.git"
+  },
+  "homepage": "https://tryouraitools.com/tools/vibecheck-rls-claude-audit/",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Formatters",
+    "Other"
+  ],
+  "keywords": [
+    "openapi to mcp",
+    "mcp token optimizer",
+    "swagger minifier",
+    "prompt cache linter",
+    "cursor mcp tools"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "scripts": {
+    "test": "node --test tests/test_extension.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "openapi-mcp-minifier-ide",
+          "title": "OpenAPI MCP & Cache Linter",
+          "icon": "media/sidebar-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "openapi-mcp-minifier-ide": [
+        {
+          "id": "openapiMcpMinifierView",
+          "name": "MCP Token & Prompt Cache Audit"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "openapiMcpMinifier.scanWorkspace",
+        "title": "OpenAPI MCP Linter: Scan Specs & Prompt Prefixes (Free)"
+      },
+      {
+        "command": "openapiMcpMinifier.exportOptimizedBundle",
+        "title": "OpenAPI MCP Pro: Deref & Export .mcp-optimized/ Bundle"
+      },
+      {
+        "command": "openapiMcpMinifier.activateLicense",
+        "title": "OpenAPI MCP Linter: Activate Offline License Key (VB1 / BP1)"
+      },
+      {
+        "command": "openapiMcpMinifier.clearLicense",
+        "title": "OpenAPI MCP Linter: Clear Saved License Key"
+      }
+    ]
+  }
+}
