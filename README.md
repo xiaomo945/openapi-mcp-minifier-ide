@@ -1,6 +1,11 @@
 # OpenAPI to MCP & Prompt Cache Linter
 
-Local-first IDE linter and optimizer for AI coding tools (VS Code, Cursor, Windsurf, Kiro): shrink bloated OpenAPI tool definitions before they hit your MCP context window and prevent silent Anthropic/OpenAI Prompt Cache misses.
+Local-first IDE linter and optimizer for AI coding tools (**VS Code**, **Cursor**, **Windsurf**, **Kiro**): shrink bloated OpenAPI tool definitions before they hit your MCP context window and prevent silent Anthropic/OpenAI Prompt Cache misses in 60 seconds.
+
+- ⚡ **Try Free Browser Companion (Zero Setup)**: [PromptVault Token Optimizer (`tryouraitools.com`)](https://tryouraitools.com/tools/promptvault/) · [OpenAPI MCP Optimizer on Apify](https://apify.com/flyinghippo/openapi-mcp-optimizer)
+- 🔑 **Unlock Pro Batch `.mcp-optimized/` Export (`Offline Ed25519 Key`)**: [**Buy `VB1` Pro (`$49` Creem)**](https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv) · [**Buy `BP1` All-Access Suite (`$149` Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [Claude Code Token Guardrail Kit (`$49` Gumroad)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit)
+
+---
 
 ## Free Features (Zero Setup)
 
@@ -8,9 +13,9 @@ Local-first IDE linter and optimizer for AI coding tools (VS Code, Cursor, Winds
 - **Prompt Cache Prefix Linter**: Flags dynamic `{{timestamp}}`, `{{now}}`, `{{uuid}}`, `${DATE}`, and ISO-8601 literals inside the **first 600 characters** of `.md`, `.txt`, `.cursorrules`, and `CLAUDE.md` prompt files, where cache keys break across turns.
 - **OpenAPI Spec Overhead Counter**: Inspects `openapi.yaml`, `openapi.json`, and `swagger.json` specs and estimates removable bloat (`example`, `examples`, `x-*`, `externalDocs`).
 
-## Pro Features (Offline Ed25519 License: `VB1` or `BP1`)
+## Pro Features (Offline Ed25519 License: `VB1` `$49` or `BP1` `$149`)
 
-Unlockable via `OpenAPI MCP Linter: Activate Offline License Key` with a signed **VB1 ($49)** or **BP1 ($149)** license key verified 100% locally via Ed25519:
+Unlockable via `OpenAPI MCP Linter: Activate Offline License Key` with a signed [**`VB1` (`$49`)**](https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv) or [**`BP1` (`$149`)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) license key verified 100% locally via Ed25519:
 
 - **One-Click `.mcp-optimized/` Export**:
   - `mcp.json`: Ready-to-wire local MCP server manifest template pointing at your trimmed schema definitions.
@@ -19,5 +24,6 @@ Unlockable via `OpenAPI MCP Linter: Activate Offline License Key` with a signed 
 
 ## Links
 
-- Documentation & License Keys: <https://tryouraitools.com/tools/vibecheck-rls-claude-audit/>
+- Browser Sandbox & Key Activation: <https://tryouraitools.com/tools/promptvault/>
+- All Compliance & Security Kits: <https://tryouraitools.com/kit/>
 - Source & Issue Tracker: <https://github.com/xiaomo945/openapi-mcp-minifier-ide>
