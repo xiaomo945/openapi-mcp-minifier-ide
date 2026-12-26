@@ -27,3 +27,7 @@ Unlockable via `OpenAPI MCP Linter: Activate Offline License Key` with a signed 
 - Browser Sandbox & Key Activation: <https://tryouraitools.com/tools/promptvault/>
 - All Compliance & Security Kits: <https://tryouraitools.com/kit/>
 - Source & Issue Tracker: <https://github.com/xiaomo945/openapi-mcp-minifier-ide>
+
+## 2027 Empirical Benchmark: MCP Schema Token Tax & Cache Invalidation (n=32 npm MCP Servers)
+- **Full Interactive Report (TryOurAITools)**: [https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/](https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/?utm_source=github&utm_medium=readme&utm_campaign=reportB_mcp_tax)
+- **Open Sanitized CSV & SVGs (GitHub Gist)**: [https://gist.github.com/xiaomo945/2844672bc7b16f9b1f8c8e3eaef50a71](https://gist.github.com/xiaomo945/2844672bc7b16f9b1f8c8e3eaef50a71)
